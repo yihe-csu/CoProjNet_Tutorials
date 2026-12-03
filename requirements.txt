@@ -1,0 +1,16 @@
+numpy
+scipy
+pandas
+pyarrow
+scikit-learn
+torch
+xgboost
+matplotlib
+jupyterlab
+ipykernel
+nbformat
+
+# Original manuscript 3D CPU renderers
+numba
+Pillow
+seaborn

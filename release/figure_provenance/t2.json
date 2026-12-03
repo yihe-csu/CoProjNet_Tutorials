@@ -1,0 +1,102 @@
+{
+  "tutorial": 2,
+  "source_notebook": "manuscript:3_2/Figure_plot/Figure3_Molecular_Spatial_Integration_and_Target_Query_Ablation.ipynb",
+  "source_notebook_sha256": "80ed2c72f9dbe6309ba68fd60959774868f4056b8f5eb5b85110db782ac4909a",
+  "cell_index_convention": "zero-based notebook index",
+  "cells": {
+    "2": {
+      "sha256": "91ede7533c335644967a23ceb58f15d111ec338ce0ee706b720fbf5e743f7092",
+      "role": "style and helpers"
+    },
+    "3": {
+      "sha256": "ddb7b39c613067db189d61109c39c8ea93c9645ea48f2e89c316204699b877a8",
+      "role": "frozen input reconstruction"
+    },
+    "5": {
+      "sha256": "6c0cebb396cc36d62ea41e1c0b21a6c62aea1805c3eb1bcb6399af0e132dbe1f",
+      "role": "draw_inputs"
+    },
+    "11": {
+      "sha256": "8a276ecf2e10139be583e06967fb1087f0317a1c498c9f04cf7bcaedd06978d6",
+      "role": "draw_targets"
+    },
+    "13": {
+      "sha256": "acafb761abc62fcf7ea3d3b022ee10b3615695e84980fd7496fe851449d6e0e0",
+      "role": "draw_sections"
+    },
+    "19": {
+      "sha256": "7f5add98bf135f8aeb227edf75f1fee6849e500b4efc7aaca7a133eb2621d987",
+      "role": "original panel dimensions and panel letters"
+    }
+  },
+  "reference_assembled_png": "source:CoProjNet_Mechanism_Ablation_Fig_3.png",
+  "plot_function_changes": [
+    "Added explicit data arguments in place of notebook globals; function bodies unchanged."
+  ],
+  "allowed_adapter_changes": [
+    "Portable input directory and pinned tiny CSV copies.",
+    "Reuse only needed E01/E03 source input reconstruction and checks.",
+    "Runtime export in place of original savefig helper.",
+    "Extract 3a, 3d and 3e at their original millimetre panel dimensions, preserving panel-relative layout.",
+    "Visual QA: lift largest-positive gain annotation by5.5pt to avoid seed markers; data/bar/point positions unchanged.",
+    "Final PDF geometry QA: mean labels lifted4pt and all three signed gain labels lifted5.5pt, avoiding original guide/seed markers without changing data geometry."
+  ],
+  "colors": {
+    "Full": "#2F5D8A",
+    "Gene-only": "#2E7D5B",
+    "Spatial-only": "#B2473E",
+    "positive_query_gain": "#2F5D8A",
+    "negative_query_gain": "#B2473E"
+  },
+  "statistics": {
+    "input": "5 seed-averaged folds; sample SD ddof=1",
+    "target": "paired pooled-OOF AP difference at seeds42/43/44; 15 targets including AUD-I and ECT-C negatives",
+    "section": "mean paired Macro-AUPRC difference across seeds42/43/44, all36 held-out sections;32 positive and4 negative"
+  },
+  "inputs": {
+    "e01_fold_seed_average.csv": {
+      "path": "results:3_2/E01_Input_Modality_Ablation/20261110_e01_cv5_sd42_43_44/benchmark/fold_seed_average.csv",
+      "sha256": "a74ab4c9140561b73b2de214e99618c6a51dc4936eb2af80e1218cf70f57d325"
+    },
+    "e01_overall_summary.csv": {
+      "path": "results:3_2/E01_Input_Modality_Ablation/20261110_e01_cv5_sd42_43_44/benchmark/overall_summary.csv",
+      "sha256": "1f23c7c1f2a893c57aeda08e470c27e738e975b6fdf8ac0c4a489437256b189d"
+    },
+    "e01_paired_summary.csv": {
+      "path": "results:3_2/E01_Input_Modality_Ablation/20261110_e01_cv5_sd42_43_44/benchmark/paired_summary.csv",
+      "sha256": "6d2d0bd4bce8af27d333922b853b7c12819cc978cc936b6db303f928d38b848c"
+    },
+    "e03_target_seed_metrics.csv": {
+      "path": "results:3_2/E03_Target_Query_Ablation/20261110_e03_cv5_sd42_43_44/benchmark/target_seed_metrics.csv",
+      "sha256": "b1b3109d1e39191a327b0bbf226fe294182c55e36e73ac0df9d40f7ed69e272e"
+    },
+    "e03_slice_seed_metrics.csv": {
+      "path": "results:3_2/E03_Target_Query_Ablation/20261110_e03_cv5_sd42_43_44/benchmark/slice_seed_metrics.csv",
+      "sha256": "c493a787994dcf0babff79b14ffcc656182bd9983ffb754a76fc4cd2f67cac8e"
+    },
+    "slice_roles.csv": {
+      "path": "results:3_1/R3_1_Fresh_V1/20261106_165328_sd42_43_44/protocol/slice_roles.csv",
+      "sha256": "173b3883f1fa742d5b04d12d6ddb59bf3e1148332976f55a80f52b31b76575dc"
+    },
+    "target_schema.csv": {
+      "path": "SPIDER-seq:sp_PFC_training_bundle_v1/target_schema.csv",
+      "sha256": "8cf7de25ae14ead7b97be1cfb010153ebc338f1ec7cfd44ddec25c13086ddc88"
+    }
+  },
+  "final_presentation_adjustments": [
+    "Mean labels lifted4pt to clear guide strokes; largest positive gain label lifted5.5pt",
+    "Negative gain labels stay on the original mean anchor and same target row, with horizontal offset-2pt instead of-4pt to avoid seed markers",
+    "No bar lengths,point positions,targetorder,colorsorstatisticschanged"
+  ],
+  "reader_revision": [
+    "Natural analysis headings and concise procedural explanations",
+    "Three independent plotting cells; no panel letters drawn",
+    "Existing drawing bodies, dimensions, colors, all observations and numerical calculations preserved"
+  ],
+  "reader_plotting_entries": [
+    "plot_input_contributions",
+    "plot_target_query_gains",
+    "plot_section_query_gains"
+  ],
+  "panel_letters_in_reader_exports": false
+}

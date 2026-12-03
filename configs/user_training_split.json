@@ -1,0 +1,8 @@
+{
+  "group_key": "animal_id",
+  "validation_groups": ["replace_with_validation_animal_id"],
+  "test_groups": ["replace_with_test_animal_id"],
+  "seed": 42,
+  "max_epochs": 200,
+  "patience": 20
+}

@@ -1,0 +1,14 @@
+{
+  "dataset_id": "replace_with_your_cohort_id",
+  "expression": {
+    "id": "replace_with_your_processing_version",
+    "unit": "describe_the_measured_quantity",
+    "normalization": "describe_the_actual_processing_steps"
+  },
+  "coordinates": {
+    "id": "replace_with_your_shared_coordinate_frame_version",
+    "unit": "replace_with_actual_units",
+    "frame": "describe_axes_origin_orientation_and_section_or_animal_correspondence"
+  },
+  "label_definition": "describe_the_measured_projection_assay_target_coverage_and_side_convention"
+}

@@ -1,0 +1,4 @@
+input_position,field,source,min,max,units,origin,direction,mirror_rotation_scale_translation,ccf_map,archive_to_bundle_verified,external_compatible
+0,ML_new,original Seurat meta.data; identical in h5ad and float32 bundle,-2.801471710205078,2.806833028793335,upstream construction unresolved,unresolved,unresolved,not documented in recovered generating code; no fitted transform accepted,not established,True,False
+1,DV_new,original Seurat meta.data; identical in h5ad and float32 bundle,-4.566080570220947,-0.8461702466011047,upstream construction unresolved,unresolved,unresolved,not documented in recovered generating code; no fitted transform accepted,not established,True,False
+2,AP_new,original Seurat meta.data; identical in h5ad and float32 bundle,0.5555555820465088,2.5,upstream construction unresolved,unresolved,unresolved,not documented in recovered generating code; no fitted transform accepted,not established,True,False

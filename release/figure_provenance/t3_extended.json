@@ -1,0 +1,169 @@
+{
+  "sources": [
+    {
+      "source": "manuscript:3_3/E01_Whole_Section_Projection_Recovery/04_plot_E01_main_panels_revised.ipynb",
+      "cell": 6,
+      "function": "rasterize_surface",
+      "sha256": "e2ca020fc7173d3bff28a447dabb44f839bdc890ec528baadfc6049d9cada976"
+    },
+    {
+      "source": "manuscript:3_3/E01_Whole_Section_Projection_Recovery/04_plot_E01_main_panels_revised.ipynb",
+      "cell": 6,
+      "function": "pfc_surface_geometry",
+      "sha256": "d1004ede08310a2a3dc841d1b7d46266503e4bf23ca350642b2b52a8cba3ccd7"
+    },
+    {
+      "source": "manuscript:3_3/E01_Whole_Section_Projection_Recovery/04_plot_E01_main_panels_revised.ipynb",
+      "cell": 6,
+      "function": "surface_ap_style",
+      "sha256": "ae69c727f7eeda4bba8dcc809685cc3022fda9699c7e4d06256b41b0cbed0986"
+    },
+    {
+      "source": "manuscript:3_3/E01_Whole_Section_Projection_Recovery/04_plot_E01_main_panels_revised.ipynb",
+      "cell": 9,
+      "function": "draw_panel_a_surface",
+      "sha256": "4c7da43e9002a4793f086d9e08d2452dcbf19ba901f99decdc2b00f065e335e7"
+    },
+    {
+      "source": "manuscript:3_3/E01_Whole_Section_Projection_Recovery/04_plot_E01_main_panels_revised.ipynb",
+      "cell": 11,
+      "function": "draw_panel_a_locator",
+      "sha256": "c10cff5f4b5827376b10396db4938bb779e145b80b854f484b596d6bb5e4901a"
+    },
+    {
+      "source": "manuscript:3_3/E02_Regional_and_Local_Projection_Recovery/04_plot_E02_main_panels_v2.ipynb",
+      "cell": 3,
+      "function": "canvas",
+      "sha256": "7b658aae9c5524befe502bd95f5f01c23b4bcde92fba75a374af464b5334770b"
+    },
+    {
+      "source": "manuscript:3_3/E02_Regional_and_Local_Projection_Recovery/04_plot_E02_main_panels_v2.ipynb",
+      "cell": 3,
+      "function": "place",
+      "sha256": "cc4cb1eb52e7bc6cf791a0b38b01914a37bd7049060aef3228b93463edd185d1"
+    },
+    {
+      "source": "manuscript:3_3/E02_Regional_and_Local_Projection_Recovery/04_plot_E02_main_panels_v2.ipynb",
+      "cell": 3,
+      "function": "label",
+      "sha256": "53ade801d9e8cbb149fa43a160acbf94121303266748416a9f72c30848ed03dc"
+    },
+    {
+      "source": "manuscript:3_3/E02_Regional_and_Local_Projection_Recovery/04_plot_E02_main_panels_v2.ipynb",
+      "cell": 5,
+      "function": "atlas_geometry",
+      "sha256": "2621ee86f37bff1ac27faa99300cf72623865a9d6c3b9c3a0510e61af5cd76a3"
+    },
+    {
+      "source": "manuscript:3_3/E02_Regional_and_Local_Projection_Recovery/04_plot_E02_main_panels_v2.ipynb",
+      "cell": 5,
+      "function": "atlas_project",
+      "sha256": "c367e571fd18d9d04e8075ae85294ae9dd09d2117eb6d50dc52564e324359759"
+    },
+    {
+      "source": "manuscript:3_3/E02_Regional_and_Local_Projection_Recovery/04_plot_E02_main_panels_v2.ipynb",
+      "cell": 5,
+      "function": "render_atlas_surface",
+      "sha256": "aa7f0a5486bb1f76fd66cba1b4a4b8b7fb9bc3b6a7c27c2b312ddc7c7542c502"
+    },
+    {
+      "source": "manuscript:3_3/E02_Regional_and_Local_Projection_Recovery/04_plot_E02_main_panels_v2.ipynb",
+      "cell": 5,
+      "function": "atlas_scene",
+      "sha256": "fa572f773cb7cded00468e978c68a9663b97b4932d477b2120de95f35a60468b"
+    },
+    {
+      "source": "manuscript:3_3/E02_Regional_and_Local_Projection_Recovery/04_plot_E02_main_panels_v2.ipynb",
+      "cell": 5,
+      "function": "draw_atlas",
+      "sha256": "84d5f0903e98a6603ac67cc1844ee7d8ed76e5840c0661191e0bb55a8bd84397"
+    },
+    {
+      "source": "manuscript:3_3/E02_Regional_and_Local_Projection_Recovery/04_plot_E02_main_panels_v2.ipynb",
+      "cell": 5,
+      "function": "atlas_legend",
+      "sha256": "cef0175de0fc9c7acdb978c466c95dc7933404adfa04ed6be439e723ea6b046f"
+    },
+    {
+      "source": "manuscript:3_3/E02_Regional_and_Local_Projection_Recovery/04_plot_E02_main_panels_v2.ipynb",
+      "cell": 5,
+      "function": "draw_orientation",
+      "sha256": "64610673651cb427402b3e29aa5eeddc293397dd02471e6ccb04308e50c0a8a3"
+    },
+    {
+      "source": "manuscript:3_3/E04_External_MERFISH_Application/Figure_plot/01_plot_E04_coordinate_transfer_panels.ipynb",
+      "cell": 3,
+      "function": "figure",
+      "sha256": "93e5ecc36539c7f9bb113060510c360929fa7e45f67374020a88cb8cc8742de9"
+    },
+    {
+      "source": "manuscript:3_3/E04_External_MERFISH_Application/Figure_plot/01_plot_E04_coordinate_transfer_panels.ipynb",
+      "cell": 3,
+      "function": "xy_fig",
+      "sha256": "7c5f1b0f5b80c0ff9a2fb5dc03a45de3e6e04df533fa31351d74c91b42c33d60"
+    },
+    {
+      "source": "manuscript:3_3/E04_External_MERFISH_Application/Figure_plot/01_plot_E04_coordinate_transfer_panels.ipynb",
+      "cell": 3,
+      "function": "place",
+      "sha256": "dd2902cbb623af967728b5deab38cbff309c081362c544cc6a54c9d826b8e9db"
+    },
+    {
+      "source": "manuscript:3_3/E04_External_MERFISH_Application/Figure_plot/01_plot_E04_coordinate_transfer_panels.ipynb",
+      "cell": 3,
+      "function": "text_at",
+      "sha256": "bad2cf4fd8da6634dd371d89b8caafe894dcf7e78d9b58fb8bd9ee9e088dc051"
+    },
+    {
+      "source": "manuscript:3_3/E04_External_MERFISH_Application/Figure_plot/01_plot_E04_coordinate_transfer_panels.ipynb",
+      "cell": 3,
+      "function": "rect",
+      "sha256": "72ce5b8a8d8340600d0cffbbb8cd6c146f980dc860100e79061bb45f27035a71"
+    },
+    {
+      "source": "manuscript:3_3/E04_External_MERFISH_Application/Figure_plot/01_plot_E04_coordinate_transfer_panels.ipynb",
+      "cell": 3,
+      "function": "strip",
+      "sha256": "d35c59914dd08eeeb260ce751f46be42fd808ae8ec5a5f5ae94580973720a352"
+    },
+    {
+      "source": "manuscript:3_3/E04_External_MERFISH_Application/Figure_plot/01_plot_E04_coordinate_transfer_panels.ipynb",
+      "cell": 3,
+      "function": "map_axis",
+      "sha256": "4310657a550f4bd35ffc3de117f9986ac9f494f72800e2c4e5fd87729792bc5f"
+    },
+    {
+      "source": "manuscript:3_3/E04_External_MERFISH_Application/Figure_plot/01_plot_E04_coordinate_transfer_panels.ipynb",
+      "cell": 3,
+      "function": "measured_map",
+      "sha256": "0a8344a48c2547591d07dce207e787027ba82041ea32cbd0bfd4edf34c38ed6f"
+    },
+    {
+      "source": "manuscript:3_3/E04_External_MERFISH_Application/Figure_plot/01_plot_E04_coordinate_transfer_panels.ipynb",
+      "cell": 3,
+      "function": "prediction_map",
+      "sha256": "b5327c411e9dcbfbee71d356db0bb4fff008b575f66615d8f9c5192fbaa01978"
+    },
+    {
+      "source": "manuscript:3_3/E04_External_MERFISH_Application/Figure_plot/01_plot_E04_coordinate_transfer_panels.ipynb",
+      "cell": 4,
+      "function": "scatter_source",
+      "sha256": "fef2d63166c08fa2bb7073a16a87038599da125d098164456c75fe679811f517"
+    },
+    {
+      "source": "manuscript:3_3/E04_External_MERFISH_Application/Figure_plot/01_plot_E04_coordinate_transfer_panels.ipynb",
+      "cell": 4,
+      "function": "draw_h",
+      "sha256": "8bef667d47170b0b9d62bac1b9cf9156c0784c5822be0636ac671e797c3b739b"
+    }
+  ],
+  "source_group_e_cell": 7,
+  "source_group_e_sha256": "5eeb66f340b14d07cd8327e4f01762574f7c567d7fbd9eb34629c08418dffc53",
+  "adaptations": [
+    "Portable data/mesh bindings; original functions and complete local group retained",
+    "No panel letters; a surface and locator combined as vector subfigures",
+    "External six-map group only; original Full source-share scatter used for j",
+    "Local group export receives its actual comparable atlas/map axes; anatomy audit checks shared DV/AP-strip columns"
+  ],
+  "reader_revision": "Seven independent plot groups; previous3.4–3.6 removed; no panel letters"
+}

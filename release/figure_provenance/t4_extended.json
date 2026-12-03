@@ -1,0 +1,163 @@
+{
+  "sources": [
+    {
+      "file": "b_5.py",
+      "function": "axis_mm",
+      "sha256": "d615ff130cfea9b491c76096c6d1295d913eef55af0427c304214efda998d1a6"
+    },
+    {
+      "file": "b_5.py",
+      "function": "text_mm",
+      "sha256": "fb4a36530048746a989f0aa237be4be4f82a937d07f581dc3a165e887ed3becb"
+    },
+    {
+      "file": "b_5.py",
+      "function": "heading",
+      "sha256": "b2183c6be40bebac7ef9b0fdb55113f248c3be848332d5f8e0e29e8bbe5ade85"
+    },
+    {
+      "file": "b_5.py",
+      "function": "spatial_base",
+      "sha256": "8330a4d66b2807e4c0e61b0b1e2998c814c5a4d4f016f2b56274a031818fef37"
+    },
+    {
+      "file": "b_5.py",
+      "function": "draw_b_spatial",
+      "sha256": "85c1759fffecf3879182ecc0d0b0c212397c75c735421ba608cf5b105ac4d8f3"
+    },
+    {
+      "file": "b_5.py",
+      "function": "deterministic_offsets",
+      "sha256": "df036665a1bcd406434c34e5755ca8169adc2f45551bc1be08ead57e9b7d88c2"
+    },
+    {
+      "file": "b_5.py",
+      "function": "draw_b_statistics",
+      "sha256": "5f335b249e80ae4c44ecf3c3ef50cb633b93312ef390653765111e1ff1dad799"
+    },
+    {
+      "file": "b_5.py",
+      "function": "draw_panel_b",
+      "sha256": "1c7c27adad64b7302d87afc3d7cc5277934a5b36bf550b80301b76fb060e7a69"
+    },
+    {
+      "file": "b_5.py",
+      "function": "dark_b_axis",
+      "sha256": "3f86938cb2483192213bdf3752f1e510d2cb61817e960dd95f5030b518584ef3"
+    },
+    {
+      "file": "b_5.py",
+      "function": "b_legend",
+      "sha256": "55811602674d7ba3eeb88cd81bd7a6e39003d9973e491a804afba625aa854a06"
+    },
+    {
+      "file": "j_8.py",
+      "function": "axmm",
+      "sha256": "b538a10323ec1f1ac0984bdf1b8ef08eab9f9a20d480ee50f9ef6cb45141204f"
+    },
+    {
+      "file": "j_8.py",
+      "function": "textmm",
+      "sha256": "e4de0726f9d7a0c1c299e7df4503494dd705c811a052e803a1b0cd9f1a50b3e8"
+    },
+    {
+      "file": "j_8.py",
+      "function": "figure",
+      "sha256": "6eb5298b023b22cb4d589eb5aa837ec92fe31d3d5673809c1a666ea4e7e3cbcf"
+    },
+    {
+      "file": "j_8.py",
+      "function": "add_backdrop",
+      "sha256": "d52c946376968ecc1d41459159672d8d5a9f49ad4b48e68b3c082e8ab95618f6"
+    },
+    {
+      "file": "j_8.py",
+      "function": "fit",
+      "sha256": "f01550bdf57ad78454fb2c75affd7eda059dd7aa626ec8a549ad1c34a47ce8c6"
+    },
+    {
+      "file": "j_8.py",
+      "function": "atlas_view",
+      "sha256": "91bccfca11dabd1cf1781d30928b25d7e301c3b54c667e1337fe1ae312bc6ed4"
+    },
+    {
+      "file": "j_8.py",
+      "function": "scale_bar",
+      "sha256": "bd4a052277ec8e58b7b1e27e320b2879c529d78a4f25a898279363db6544b79a"
+    },
+    {
+      "file": "j_8.py",
+      "function": "fluorescence",
+      "sha256": "06c3ce07f31eeedd7a4863633841728f616ab65ed7e440ec29ae34440ff9f85e"
+    },
+    {
+      "file": "j_8.py",
+      "function": "connect_roi",
+      "sha256": "9a4426ca6b03aa892225393c786bccacc3b0138e3f51c14ccd463b375e36b681"
+    },
+    {
+      "file": "j_8.py",
+      "function": "coronal",
+      "sha256": "bc60761c000df9b408895813d5d5fdc4758ead5115be028e0784585a3274385d"
+    },
+    {
+      "file": "j_8.py",
+      "function": "main_plate",
+      "sha256": "ca68bdfd435e4afd3f8d6f37399563d34deba8aa29a4e8b16d36d65cd3eabc9c"
+    },
+    {
+      "file": "i_script_publish_final.py",
+      "function": "image_from",
+      "sha256": "c37d7e740ad27bf51efc57268dcd0e7c938e9bbb1a3ddcf6f845294987a63079"
+    },
+    {
+      "file": "i_script_publish_final.py",
+      "function": "label",
+      "sha256": "71302a66a765a20ef219ea20103666886513b3b2fa465676034acbed1c4d9a45"
+    }
+  ],
+  "adaptations": [
+    "Independent notebook plotting entries; no panel letters",
+    "Original transfer functions and native fluorescence/atlas layout retained",
+    "Native morphology pixels verified against clean published assets; vector annotations assembled as two matched rows",
+    "Only the original lower stacked-bar block is used for consensus",
+    "Transfer statistic annotation864 offset increased from15 to40 data units; transparent white-on-white axes patch; data/axes/colors unchanged"
+  ],
+  "final_panels": [
+    "5b",
+    "5d",
+    "5f-bars",
+    "5g",
+    "5h",
+    "5i",
+    "5j"
+  ],
+  "reader_revision": "Seven independent plotting cells; no panel letters; c and upper f schematic removed from reader execution",
+  "rendering": "d/g rerender genuine atlas meshes; i/j assemble SHA-verified native Cycles/official Allen image layers with newly drawn vector annotations; no Blender rerender in reader page",
+  "portable_files": [
+    {
+      "file": "coprojnet_tutorials/manuscript_figures/t4.py",
+      "sha256": "1c7a4c4b6a4bfdf4160901d4a121d4380279f6059182150bf444419ca93fc1da"
+    },
+    {
+      "file": "coprojnet_tutorials/manuscript_figures/t4_extended.py",
+      "sha256": "e8b2eaba6949eb5e69affc7f94a8eb43af99a32789f4f55c93980cbf2a710d6e"
+    },
+    {
+      "file": "coprojnet_tutorials/manuscript_figures/_sources/t4_allen.py",
+      "sha256": "b4129a542cd63a3b12c7555fb2d8bf1a90903023333a2285cb797f8771cac7d4"
+    },
+    {
+      "file": "coprojnet_tutorials/manuscript_figures/_sources/t4_consensus_bars.py",
+      "sha256": "da66ab2353f02d3828bc8fa5374ad56b23a26ab15fe0425cd5b795083f5f223f"
+    },
+    {
+      "file": "coprojnet_tutorials/manuscript_figures/_sources/t4_morphology.py",
+      "sha256": "348f04ffb7a41b2d817d6105fd42bb04386ea1461c8b7754ce44b0f0f9e1b2f1"
+    },
+    {
+      "file": "coprojnet_tutorials/manuscript_figures/_sources/t4_reference_transfer.py",
+      "sha256": "3f3ed34bb298219341a664c3bd3b797382e2d570908a2c68184ae038f483de47"
+    }
+  ]
+}
