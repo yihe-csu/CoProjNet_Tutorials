@@ -47,14 +47,11 @@ _generated/04_Unmeasured_Target_Expansion
 _generated/05_Predict_on_Your_PFC_Data
 _generated/06_Train_on_Your_Labeled_Data
 _generated/User_data
-_generated/Input_contract
 ```
 
 ```{toctree}
 :maxdepth: 1
 :caption: Reference
 
-_generated/Execution_modes
 _generated/Manuscript_figures
-_generated/README
 ```

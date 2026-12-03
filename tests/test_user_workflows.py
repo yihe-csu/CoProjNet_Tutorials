@@ -6,8 +6,11 @@ from unittest.mock import patch
 import numpy as np
 import pandas as pd
 from scipy import sparse
-from coprojnet_tutorials.user_data import UserDataset,validate_dataset,save_user_dataset,load_user_dataset,input_fingerprint,split_groups,select_section_rows
-from coprojnet_tutorials.deployment import check_compatibility,display_target
+from coprojnet_tutorials.user_workflow import (
+    UserDataset,validate_dataset,save_user_dataset,load_user_dataset,
+    input_fingerprint,split_groups,select_section_rows,
+    check_compatibility,display_target,
+)
 
 def fixture():
     cells=pd.DataFrame(dict(cell_id=[f'c{i}' for i in range(8)],section_id=['a']*4+['b']*2+['c']*2))

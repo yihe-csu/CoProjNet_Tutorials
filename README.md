@@ -39,20 +39,23 @@ python -m pip install -r requirements.txt
 jupyter lab notebooks/
 ```
 
-[Installation](Installation.md) covers environments, CPU/CUDA and optional `.h5ad`
-support. [User-data formats](docs/User_data.md) explains how to prepare your
-cohort; [model input contracts](docs/Input_contract.md) defines compatibility.
-Public data download links will be added when the prepared packs are released.
+[Installation](Installation.md) covers environments, CPU/CUDA, `.h5ad` support,
+and execution modes. [User-data formats and input contracts](docs/User_data.md)
+explains how to prepare your cohort and check compatibility with pretrained or
+custom models. Public data download links will be added when the prepared packs
+are released.
 
 ## Documentation and references
 
-The website uses the standard Read the Docs theme. Build instructions are in
-[docs/README.md](docs/README.md); edit canonical files in `notebooks/` and the
-reusable Python modules in `coprojnet_tutorials/`.
+The documentation site uses the standard Read the Docs theme. To build locally,
+install `requirements-docs.txt` and run `python tools/build_docs.py`; edit
+canonical files in `notebooks/` and reusable Python modules in
+`coprojnet_tutorials/`.
 
-- [Execution modes](docs/Execution_modes.md): training switches and output locations
-- [Plotting provenance](docs/Manuscript_figures.md): drawing implementations and statistical definitions
-- [Data and code provenance](release/Provenance.md): portable source and checksum records
+- [Installation and execution modes](Installation.md): environments, training switches, and output locations
+- [Data packs](Data.md): pack structure, download layout, and verification
+- [User-data formats and input contracts](docs/User_data.md): preparing custom cohorts and model compatibility
+- [Manuscript figure mapping](docs/Manuscript_figures.md): plotting implementations and statistical definitions
 
 The bundled `vendor/CoProjNet/` snapshot supplies the model APIs. An alternative
 compatible checkout can be selected with `COPROJNET_CODE_ROOT`.

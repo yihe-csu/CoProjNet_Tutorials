@@ -1,2 +1,0 @@
--r requirements.txt
-anndata>=0.10

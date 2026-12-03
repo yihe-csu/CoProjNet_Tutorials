@@ -28,8 +28,7 @@ repository root; their members populate `data/`.
 | `09_user_data_examples.zip` | Source replay and compact supervised examples |
 
 Tutorials 5–6 load their portable folders independently of pack 01. Tutorial 6
-generates weights in `outputs/`; these are not duplicated in pack 09. The
-optional pack-07 API is `coprojnet_tutorials.confirmation.acb_confirmation(pfc)`.
+generates weights in `outputs/`; these are not duplicated in pack 09.
 
 ## Verify the selected inputs
 
@@ -40,7 +39,7 @@ checksums are in `release/archive_manifest.csv`.
 ```python
 from pathlib import Path
 import pandas as pd
-from coprojnet_tutorials._shared import file_sha256
+from coprojnet_tutorials.core import file_sha256
 
 required = {'01_common.zip', '02_benchmark_predictions.zip',
             '08_manuscript_figure_data.zip'}  # Tutorial 1

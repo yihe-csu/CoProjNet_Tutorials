@@ -23,7 +23,7 @@ them to be resolved before fitting.
 
 ## Import a measured h5ad layer
 
-Install `requirements-user-data.txt` to enable `.h5ad` import. Explicitly select
+`anndata` is included in `requirements.txt` for `.h5ad` import. Explicitly select
 the measured layer and the observation columns; the importer performs no gene
 imputation, expression normalization or coordinate registration.
 
@@ -31,7 +31,7 @@ Copy the [dataset-definition template](../configs/user_dataset_definition.json)
 and replace its descriptive fields with your actual assay and coordinate information.
 
 ```python
-from coprojnet_tutorials.user_data import from_h5ad, save_user_dataset
+from coprojnet_tutorials.user_workflow import from_h5ad, save_user_dataset
 
 definition = {
     'dataset_id': 'my_PFC_cohort',
@@ -63,13 +63,25 @@ For large transcriptomes, choose a justified panel using training data and plan
 the corresponding memory budget before fitting. The model derives its dimensions
 from the resulting feature and target schema.
 
+## Input contract types
+
+| Contract kind | Compatible input |
+|---|---|
+| `user_supervised` (Tutorial 6) | Trained gene panel and declared expression/coordinate definitions |
+| `original_source` (bundled 32-gene model) | Exact verified archived source representation (`verified_source_replay`) |
+| Hidden/unmeasured-target task (Tutorial 4) | 32 binary RNA detection features (coordinates excluded from target head) |
+
 ## Pretrained prediction
 
 Tutorial 5 loads a checkpoint and matching input contract, aligns measured genes
 by name, checks expression/coordinate definitions and exports projection scores.
-Extra genes are allowed; required genes must be measured. See the focused
-[model input contract reference](Input_contract.md) for original-source readiness,
-coordinate conventions and task-specific model differences.
+Extra genes are allowed; required genes must be measured. For the bundled
+32-gene `original_source` checkpoint, audited reference tables provide
+[gene definitions](../release/deployment/original_gene_reference.csv),
+[coordinate provenance](../release/deployment/original_coordinate_reference.csv),
+and [target definitions](../release/deployment/original_target_reference.csv);
+new external assays require resolving upstream expression construction,
+physical/CCF-to-model coordinate transform, and original I/C side encoding.
 
 ## Train with your cohort's projection labels
 

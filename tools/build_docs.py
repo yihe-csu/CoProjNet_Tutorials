@@ -13,7 +13,7 @@ from uuid import uuid4
 
 ROOT=Path(__file__).resolve().parents[1]
 PAGES=('Installation.md','Data.md')
-GUIDES=('Execution_modes.md','Input_contract.md','Manuscript_figures.md','User_data.md','README.md')
+GUIDES=('Manuscript_figures.md','User_data.md')
 
 def _generated_target(source,relative):
     source=source.resolve()

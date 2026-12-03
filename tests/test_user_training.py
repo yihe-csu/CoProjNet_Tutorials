@@ -7,9 +7,10 @@ import pandas as pd
 from unittest.mock import patch
 from scipy import sparse
 from test_user_workflows import fixture
-from coprojnet_tutorials.user_training import prepare_training,fit_user_model,evaluate_predictions
-from coprojnet_tutorials.user_data import split_groups,from_h5ad
-from coprojnet_tutorials.deployment import load_pretrained,predict_dataset
+from coprojnet_tutorials.user_workflow import (
+    prepare_training,fit_user_model,evaluate_predictions,
+    split_groups,from_h5ad,load_pretrained,predict_dataset,
+)
 
 try:
     HAS_CORE=importlib.util.find_spec('torch') is not None and importlib.util.find_spec('src') is not None
@@ -18,8 +19,8 @@ except ModuleNotFoundError:HAS_CORE=False
 @unittest.skipUnless(HAS_CORE,'Run model API tests in the configured CoProjNet scientific environment')
 class UserTrainingTest(unittest.TestCase):
     def test_training_cache_tracks_shared_preprocessing_source(self):
-        from coprojnet_tutorials import _shared
-        from coprojnet_tutorials.training import run_contract
+        from coprojnet_tutorials import core as _shared
+        from coprojnet_tutorials.modeling import run_contract
         with tempfile.TemporaryDirectory() as directory:
             root=Path(directory);common=root/'common';common.mkdir()
             (common/'formal_config.json').write_text(json.dumps(dict(loss={},graph={},model={})))

@@ -12,12 +12,10 @@ manuscript analysis.
 | 3 | 4a, 4b, 4d, 4e, 4f, 4i right, 4j | Anatomical sampling;3D maps;matched section;complete local comparison;local AUROC;three-target external spatial group;source-share scatter |
 | 4 | 5b, 5d, 5f bars, 5g, 5h, 5i, 5j | Reference transfer; screening gains/locators; consensus bars; spatial candidates; regional allocation; two-neuron whole/local group; Allen tracer group |
 
-Each Notebook calls its chapter module in
-`coprojnet_tutorials/manuscript_figures/`. Drawing functions are readable Python;
-the longer Figure 5 source blocks are separate files in its `_sources/` folder.
-`release/manuscript_panel_manifest.csv` records source Notebook cells, public
-drawing entry points, output names and scientific definitions. Source code
-hashes and documented adaptations accompany it in `release/figure_provenance/`.
+Each Notebook calls its chapter module (`t1.py`–`t4.py`) in
+`coprojnet_tutorials/manuscript_figures/`, reusing `vendor/CoProjNet/src/plot.py`
+for shared 3D atlas rasterization. Statistical estimands and presentation
+conventions are documented directly below and beside each plotting cell.
 
 ## Changes limited to presentation and portability
 

@@ -7,7 +7,7 @@ import matplotlib.pyplot as plt
 from matplotlib.lines import Line2D
 from matplotlib.patches import Patch
 from matplotlib.ticker import AutoMinorLocator
-from .runtime import export, verify_inputs
+from ..core import export, verify_inputs
 
 METHODS = ("CoProjNet", "XGBoost")
 METHOD_LABEL = {"CoProjNet": "CoProjNet", "XGBoost": "SPIDER-seq"}
@@ -423,7 +423,7 @@ def plot_fold_seed_gains(data_dir,output_dir):
 
 def benchmark_metrics(pfc):
     """Evaluate the stored scores and expose the standard display names."""
-    from ..analysis import full_benchmark
+    from ..benchmark import full_benchmark
     frame,target,summary=full_benchmark(pfc)
     expected=pd.read_csv(pfc['root']/'reference_checks/overall_summary.csv').set_index('model')
     for method,reference in [('Full','CoProjNet'),('XGBoost','XGBoost')]:
@@ -436,7 +436,7 @@ def benchmark_metrics(pfc):
     return frame,target,summary
 
 def saved_predictions(pfc,method,seed):
-    from ..data import prediction
+    from ..benchmark import prediction
     return prediction(pfc,{'CoProjNet':'Full','SPIDER-seq':'XGBoost'}[method],seed)
 
 def format_training_summary(fit_record,fold,seed):
@@ -487,7 +487,7 @@ def training_progress():
         finally:progress.flush()
 
 def train_spider_seq(pfc,run_folder,fold,seed):
-    from ..training import train_xgboost
+    from ..modeling import train_xgboost
     with training_progress(),warnings.catch_warnings():
         warnings.filterwarnings('ignore',message='Your system has an old version of glibc.*',category=FutureWarning)
         return train_xgboost(pfc,run_folder,fold,seed)

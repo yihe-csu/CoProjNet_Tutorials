@@ -3,7 +3,7 @@ import numpy as np
 import matplotlib.pyplot as plt
 from matplotlib.colors import LinearSegmentedColormap
 from matplotlib.lines import Line2D
-from .figure_export import export
+from .core import export
 
 STYLE={'font.family':['Arial','DejaVu Sans'],'font.size':7,'axes.labelsize':7,'axes.titlesize':7.5,'xtick.labelsize':6,'ytick.labelsize':6,
        'axes.linewidth':.5,'svg.fonttype':'none','pdf.fonttype':42,'figure.facecolor':'white'}

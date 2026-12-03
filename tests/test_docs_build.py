@@ -26,9 +26,9 @@ class DocumentationStageTest(unittest.TestCase):
                 outputs=[nbformat.v4.new_output('stream',text='Saved result\n')])])
         nbformat.write(book,root/'notebooks/01_example.ipynb')
         for name in ['Installation.md','Data.md']:(root/name).write_text('# '+name,encoding='utf8')
-        for name in ['Execution_modes.md','Input_contract.md','Manuscript_figures.md','User_data.md','README.md']:(root/'docs'/name).write_text('# '+name,encoding='utf8')
+        for name in ['Manuscript_figures.md','User_data.md']:(root/'docs'/name).write_text('# '+name,encoding='utf8')
         (root/'coprojnet_tutorials/example.py').write_text("raise RuntimeError('Never import scientific code during docs build')",encoding='utf8')
-        (root/'release/environment.json').write_text('{}')
+        (root/'release/archive_manifest.csv').write_text('archive,sha256\n')
 
     def test_sources_outputs_links_and_no_execution(self):
         with tempfile.TemporaryDirectory() as d:
@@ -52,13 +52,13 @@ class DocumentationStageTest(unittest.TestCase):
             self.assertFalse((root/'docs/source/_generated/01_example.ipynb').exists())
             self.assertTrue(authored.exists())
 
-    def test_maintainer_guide_link_has_a_staged_target(self):
+    def test_user_guide_link_has_a_staged_target(self):
         with tempfile.TemporaryDirectory() as d:
             root=Path(d);self.fixture(root)
-            (root/'Installation.md').write_text('[Build documentation](docs/README.md)',encoding='utf8')
+            (root/'Installation.md').write_text('[User data](docs/User_data.md)',encoding='utf8')
             self.module.stage_documents(root)
-            self.assertTrue((root/'docs/source/_generated/README.md').is_file())
-            self.assertIn('(README.md)',(root/'docs/source/_generated/Installation.md').read_text(encoding='utf8'))
+            self.assertTrue((root/'docs/source/_generated/User_data.md').is_file())
+            self.assertIn('(User_data.md)',(root/'docs/source/_generated/Installation.md').read_text(encoding='utf8'))
 
     def test_unsafe_previous_manifest_rejected(self):
         with tempfile.TemporaryDirectory() as d:

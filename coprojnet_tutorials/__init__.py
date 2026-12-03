@@ -1,3 +1,4 @@
-"""Portable educational adapters; core computation is provided by CoProjNet."""
-from .data import setup, load_pfc, prediction
-__version__ = '0.1.0'
+"""Portable CoProjNet tutorial library."""
+from .benchmark import setup, load_pfc, prediction
+
+__all__ = ["setup", "load_pfc", "prediction"]

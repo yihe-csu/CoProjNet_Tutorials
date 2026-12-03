@@ -1,7 +1,6 @@
 # Installation
 
-The scientific examples were validated with **Python 3.12**. Exact package
-versions are recorded in `release/environment.json`. Use a separate environment:
+The scientific examples were validated with **Python 3.12** (Python 3.10+ supported). Use a dedicated environment:
 
 ```bash
 python -m venv .venv
@@ -11,34 +10,33 @@ python -m ipykernel install --user --name coprojnet --display-name "Python (CoPr
 jupyter lab notebooks/
 ```
 
-Select **Python (CoProjNet)** in Jupyter. Notebook setup detects the repository
-root when launched from `notebooks/`.
+Select **Python (CoProjNet)** in Jupyter. Notebook setup detects the repository root automatically when launched from `notebooks/`.
 
 ## Dependency sets
 
 | File | Purpose |
 |---|---|
-| `requirements.txt` | Scientific runtime and Jupyter |
-| `requirements-user-data.txt` | Runtime plus optional AnnData import for Tutorials 5–6 |
-| `requirements-docs.txt` | Independent Sphinx/Read the Docs build environment |
-| `requirements-validated.txt` | Exact author environment snapshot, including its CUDA-specific PyTorch build |
+| `requirements.txt` | Full scientific runtime, Jupyter, 3D CPU renderers, and optional `.h5ad` (`anndata`) import |
+| `requirements-docs.txt` | Lightweight Sphinx / Read the Docs build environment (no scientific dependencies needed) |
 
-For your own `.h5ad` input:
+Choose a PyTorch build suited to your CPU/CUDA platform. See [Data](Data.md) for the input packs needed by each page and [User-data formats](docs/User_data.md) for preparing your own cohorts.
 
-```bash
-python -m pip install -r requirements-user-data.txt
-```
+## Execution modes and outputs
 
-Choose a PyTorch build suited to your CPU/CUDA environment; the validated
-snapshot records the original environment rather than a portable installer.
-Prepared input folders do not require AnnData. See [Data](Data.md) for the
-packs needed by each page and [User-data formats](docs/User_data.md) for imports.
+Each notebook preserves its executed outputs for reading and writes regenerated tables/figures under `outputs/tutorialN/`.
+
+| Tutorial | Default execution | Optional control |
+|---|---|---|
+| 1 | Train fold 0 / seed 42; evaluate 5-fold × 3-seed OOF | `RUN_TRAINING = False` |
+| 2 | Compare saved input and query ablation models | `RUN_OPTIONAL_TRAINING` |
+| 3 | 3D/2D spatial maps, local AUROC, and external MERFISH | — |
+| 4 | Reference transfer, consensus, spatial/regional maps, and anatomy | `RUN_OPTIONAL_TRAINING` |
+| 5 | Contract check, frozen scoring, and Top-100 shortlisting | Input/checkpoint/target overrides |
+| 6 | Compact 17-gene / 2D / 3-target training, reload, and evaluation | Input folder + split JSON |
 
 ## Devices and paths
 
-CUDA is recommended for the full Tutorial 1 fit. CPU execution is supported;
-the compact Tutorial 6 example also runs on CPU. Set overrides before the first
-code cell:
+CUDA is recommended for full Tutorial 1 training; CPU execution is supported (and used for the compact Tutorial 6 example). Set overrides before the first code cell:
 
 ```python
 import os
@@ -51,17 +49,8 @@ os.environ['COPROJNET_CPU_THREADS'] = '4'
 # os.environ['COPROJNET_TUTORIAL_ROOT'] = '/absolute/path/to/CoProjNet_Tutorials'
 ```
 
-Notebooks set `CUBLAS_WORKSPACE_CONFIG=:4096:8` before importing PyTorch.
-Select GPUs with `CUDA_VISIBLE_DEVICES` before launching the kernel. Restart
-the kernel when changing the source checkout or CUDA settings.
+Notebooks set `CUBLAS_WORKSPACE_CONFIG=:4096:8` before importing PyTorch. Select GPUs with `CUDA_VISIBLE_DEVICES` before launching the kernel, and restart the kernel when changing checkout or CUDA settings.
 
-## Rendering and documentation
+## Offline 3D rendering and checkpoint safety
 
-The original CPU atlas renderer uses Numba, SciPy, Matplotlib and Pillow, with
-verified meshes from pack 08. It needs no Blender, VTK, PyVista or display server.
-Its first run compiles the Numba functions. Original image layers are included
-where a tutorial assembles morphology or fluorescence evidence.
-
-The documentation has a separate, lightweight environment and displays saved
-Notebook outputs. See [the documentation guide](docs/README.md).
-Only load trusted checkpoints: released historical models contain Python/NumPy metadata.
+The CPU atlas renderer uses Numba, SciPy, Matplotlib, and Pillow with verified meshes from pack 08—no Blender, VTK, PyVista, or display server is required (the first run compiles the Numba kernels). Only load checkpoints from trusted sources: released checkpoints contain Python/NumPy metadata.

@@ -8,7 +8,7 @@ import sys
 from unittest.mock import patch
 import numpy as np
 
-from coprojnet_tutorials._shared import (
+from coprojnet_tutorials.core import (
     resolve_project, file_sha256, standardization_statistics, standardize_pair,
 )
 

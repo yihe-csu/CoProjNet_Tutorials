@@ -1,6 +1,6 @@
 """Prevent half-tie percentage mislabelling in the published candidate budget."""
 import unittest
-from coprojnet_tutorials.plotting import percent_label
+from coprojnet_tutorials.core import percent_label
 
 class ConsensusPercentageTest(unittest.TestCase):
     def test_exact_count_half_up(self):
