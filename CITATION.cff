@@ -4,4 +4,6 @@ title: "CoProjNet Tutorials"
 type: software
 authors:
   - name: "The CoProjNet authors"
+repository-code: "https://github.com/yihe-csu/CoProjNet_Tutorials"
+url: "https://coprojnet-tutorials.readthedocs.io/en/latest/"
 license: MIT

@@ -4,6 +4,8 @@ Train a measured-target model, examine its components, interpret real spatial
 maps, and prioritize candidates for an unmeasured target. Four worked examples
 are followed by two guides for predicting and training with your own data.
 The pages preserve executed outputs; website builds display the saved results.
+Source notebooks and reusable code are hosted on
+[GitHub](https://github.com/yihe-csu/CoProjNet_Tutorials).
 
 ```{figure} _static/figures/CoProjNet_overview.png
 :alt: CoProjNet framework integrating gene expression, anatomical coordinates and co-projection relationships for neuronal projection prediction.

@@ -1,5 +1,7 @@
 # CoProjNet Tutorials
 
+[![Documentation Status](https://readthedocs.org/projects/coprojnet-tutorials/badge/?version=latest)](https://coprojnet-tutorials.readthedocs.io/en/latest/)
+
 <p align="center">
   <img src="./docs/source/_static/figures/CoProjNet_overview.png" alt="CoProjNet framework overview" width="90%">
 </p>
@@ -8,7 +10,10 @@
 relationships to predict neuronal projection profiles, map spatial patterns and
 prioritize candidates for spatially unmeasured targets.
 
-Six executable notebooks include saved results and figures for direct reading.
+Read the rendered tutorials online at
+**[coprojnet-tutorials.readthedocs.io](https://coprojnet-tutorials.readthedocs.io/en/latest/)**.
+All six executable notebooks also include saved results and figures for direct
+reading.
 
 ## Worked examples
 
@@ -47,11 +52,13 @@ are released.
 
 ## Documentation and references
 
-The documentation site uses the standard Read the Docs theme. To build locally,
-install `requirements-docs.txt` and run `python tools/build_docs.py`; edit
-canonical files in `notebooks/` and reusable Python modules in
-`coprojnet_tutorials/`.
+The online documentation is published at
+[coprojnet-tutorials.readthedocs.io](https://coprojnet-tutorials.readthedocs.io/en/latest/).
+To build the Read the Docs site locally, install `requirements-docs.txt` and run
+`python tools/build_docs.py`; edit canonical files in `notebooks/` and reusable
+Python modules in `coprojnet_tutorials/`.
 
+- [Online documentation](https://coprojnet-tutorials.readthedocs.io/en/latest/): rendered tutorials, guides, and downloadable notebooks
 - [Installation and execution modes](Installation.md): environments, training switches, and output locations
 - [Data packs](Data.md): pack structure, download layout, and verification
 - [User-data formats and input contracts](docs/User_data.md): preparing custom cohorts and model compatibility
@@ -61,5 +68,5 @@ The bundled `vendor/CoProjNet/` snapshot supplies the model APIs. An alternative
 compatible checkout can be selected with `COPROJNET_CODE_ROOT`.
 
 Code is distributed under the [MIT license](LICENSE). See [CITATION.cff](CITATION.cff)
-for software attribution; manuscript citation and public repository/site links
-will accompany publication. Third-party data retain their source licenses.
+for software attribution; manuscript citation will accompany publication.
+Third-party data retain their source licenses.
