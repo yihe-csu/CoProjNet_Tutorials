@@ -47,8 +47,9 @@ jupyter lab notebooks/
 [Installation](Installation.md) covers environments, CPU/CUDA, `.h5ad` support,
 and execution modes. [User-data formats and input contracts](docs/User_data.md)
 explains how to prepare your cohort and check compatibility with pretrained or
-custom models. Public data download links will be added when the prepared packs
-are released.
+custom models. Prepared data and checkpoints are available on
+[Figshare](https://doi.org/10.6084/m9.figshare.35214241); the [data guide](Data.md) provides direct downloads,
+workflow-specific pack selection and checksum verification.
 
 ## Documentation and references
 
@@ -69,4 +70,6 @@ compatible checkout can be selected with `COPROJNET_CODE_ROOT`.
 
 Code is distributed under the [MIT license](LICENSE). See [CITATION.cff](CITATION.cff)
 for software attribution; manuscript citation will accompany publication.
-Third-party data retain their source licenses.
+Tutorial data: He, Y. (2026), [Figshare version 1](https://doi.org/10.6084/m9.figshare.35214241.v1)
+([BibTeX](release/data_citation.bib)). The data record uses CC BY 4.0; preserve
+the accompanying source attributions for reused assets.

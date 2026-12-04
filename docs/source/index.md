@@ -6,6 +6,8 @@ are followed by two guides for predicting and training with your own data.
 The pages preserve executed outputs; website builds display the saved results.
 Source notebooks and reusable code are hosted on
 [GitHub](https://github.com/yihe-csu/CoProjNet_Tutorials).
+Prepared datasets and checkpoints are available on [Figshare](https://doi.org/10.6084/m9.figshare.35214241);
+the {doc}`data guide <_generated/Data>` lists downloads and required packs.
 
 ```{figure} _static/figures/CoProjNet_overview.png
 :alt: CoProjNet framework integrating gene expression, anatomical coordinates and co-projection relationships for neuronal projection prediction.
